@@ -20,9 +20,9 @@ const sized = (src: string, props: Omit<ImageProps, 'src'>) => {
 };
 
 export const ThemeImage = ({ src, darkSrc, className, priority, ...props }: ThemeImageProps) => {
-  // Same as before: with no night photo, nothing is shown in dark mode.
+  // With no night photo, the day photo is shown in both themes.
   if (!darkSrc) {
-    return <Image src={src} priority={priority} className={cx(className, hideInDark)} {...sized(src, props)} />;
+    return <Image src={src} priority={priority} className={className} {...sized(src, props)} />;
   }
 
   // Both versions are in the markup, so neither can be eager or preloaded

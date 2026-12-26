@@ -9,7 +9,7 @@ import { PATHS } from '@/app/_utils/constants/paths.constants';
 
 const defaultTitle = 'Alquiler Casa San Vicente 2026 | José Ignacio, Uruguay';
 const description =
-  'Alquiler casa San Vicente 2026 cerca de José Ignacio y Manantiales. Casa de estilo nórdico con 3 dormitorios, espacios abiertos y jardines. Ideal para vacaciones de verano en Uruguay.';
+  'Alquiler casa San Vicente 2026 cerca de José Ignacio y Manantiales. Casa de estilo nórdico con 3 dormitorios, piscina privada climatizada, pérgola con parrillero y jardín.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(PATHS.base),
@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     'alquiler casa manantiales',
     'alquiler casa la barra',
     'alquiler verano 2026',
+    'alquiler casa con piscina jose ignacio',
     'casa verano jose ignacio 2026',
     'alquiler temporario uruguay',
     'alquiler vacaciones maldonado',
@@ -55,10 +56,10 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: '/assets/frontpage/IMG_1271.webp',
+        url: '/assets/frontpage/og_facade_pool.jpg',
         width: 1200,
-        height: 900,
-        alt: 'Exterior de Casa San Vicente rodeada de naturaleza',
+        height: 630,
+        alt: 'Frente de Casa San Vicente con los ventanales abiertos',
       },
     ],
   },
@@ -66,7 +67,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: defaultTitle,
     description,
-    images: ['/assets/frontpage/IMG_1271.webp'],
+    images: ['/assets/frontpage/og_facade_pool.jpg'],
   },
 };
 
@@ -81,7 +82,7 @@ const structuredData = {
   identifier: 'san-vicente-house-jose-ignacio',
   name: 'San Vicente House',
   description:
-    'Casa de alquiler temporal en Pueblo San Vicente, a minutos de José Ignacio y Manantiales. Espacios abiertos, 3 dormitorios y jardines rodeados de naturaleza para disfrutar el verano 2026.',
+    'Casa de alquiler temporal en Pueblo San Vicente, a minutos de José Ignacio y Manantiales. 3 dormitorios, 2 baños y un toilette, piscina privada climatizada, pérgola con parrillero y jardín.',
   url: 'https://www.sanvicente.house',
   address: {
     '@type': 'PostalAddress',
@@ -96,12 +97,16 @@ const structuredData = {
   },
   numberOfBedrooms: 3,
   numberOfBathroomsTotal: 3,
+  numberOfFullBathrooms: 2,
+  numberOfPartialBathrooms: 1,
   floorSize: {
     '@type': 'QuantitativeValue',
-    value: 150,
+    value: 200,
     unitCode: 'MTK',
   },
   amenityFeature: [
+    { '@type': 'LocationFeatureSpecification', name: 'Private pool', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Heated pool', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Beach access', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'BBQ grill', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Gym', value: true },
@@ -113,15 +118,19 @@ const structuredData = {
     { '@type': 'LocationFeatureSpecification', name: 'Indoor fireplace', value: true },
   ],
   image: [
-    'https://www.sanvicente.house/assets/frontpage/IMG_1271.webp',
-    'https://www.sanvicente.house/assets/frontpage/night_frontpage.webp',
-    'https://www.sanvicente.house/assets/images/Dining area/dinning_IMG_7951.webp',
-    'https://www.sanvicente.house/assets/images/Bedroom_1/bath1_IMG_8483.webp',
-    'https://www.sanvicente.house/assets/images/Bedroom_2/dorm2_IMG_8482.webp',
-    'https://www.sanvicente.house/assets/images/Bedroom_3/dorm3_IMG_8485.webp',
-    'https://www.sanvicente.house/assets/images/Exterior/ext_IMG_7972.webp',
-    'https://www.sanvicente.house/assets/images/Additional_Photos/guest_bathroom_IMG_7958.webp',
-  ],
+    '/assets/frontpage/facade_pool.webp',
+    '/assets/images/Exterior/ext_pergola_lounge_pool_IMG_7230.webp',
+    '/assets/images/Exterior/ext_pool_pergola_IMG_7237.webp',
+    '/assets/images/Living_Room/living_sofas_IMG_7246.webp',
+    '/assets/images/Dining area/dining_library_IMG_7256.webp',
+    '/assets/images/Exterior/ext_house_from_garden_IMG_7226.webp',
+    '/assets/images/Exterior/ext_black_bbq_IMG_7238.webp',
+    '/assets/images/Dining area/kitchen_galley_IMG_7258.webp',
+    '/assets/images/Bedroom_1/dorm1_king_IMG_7251.webp',
+    '/assets/images/Bedroom_2/dorm2_twin_beds_IMG_7261.webp',
+    '/assets/images/Bedroom_3/dorm3_queen_garden_IMG_7273.webp',
+    '/assets/images/Bedroom_2/bath2_shower_IMG_7266.webp',
+  ].map((path) => encodeURI(`https://www.sanvicente.house${path}`)),
 };
 
 export default function RootLayout({ children }: RootLayoutProps) {
