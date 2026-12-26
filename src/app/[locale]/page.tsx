@@ -58,11 +58,11 @@ const IntroductionSection = () => {
       </div>
       <div className={css({ w: 'full', maxW: '800px', mx: 'auto', rounded: 'card', overflow: 'hidden' })}>
         <ThemeImage
-          src="/assets/frontpage/IMG_1271.webp"
-          darkSrc="/assets/frontpage/night_frontpage.webp"
-          alt="Pueblo San Vicente"
-          width={2000}
-          height={1500}
+          src="/assets/frontpage/facade_pool.webp"
+          darkSrc="/assets/frontpage/facade_dusk.webp"
+          alt={t('photoAlt')}
+          width={2560}
+          height={1375}
           style={{ width: '100%', height: 'auto' }}
           sizes="(max-width: 700px) 100vw, 700px"
           priority
@@ -84,7 +84,7 @@ const IntroductionSection = () => {
         <h2
           className={css({ textStyle: 'base', color: 'text2', fontSize: '1' })}
         >
-          Descripción
+          {t('descriptionTitle')}
         </h2>
         <p className={css({ textStyle: 'base', whiteSpace: 'pre-line' })}>
           {t('description')}
