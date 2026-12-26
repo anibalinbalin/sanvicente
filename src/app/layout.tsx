@@ -115,7 +115,6 @@ const structuredData = {
     { '@type': 'LocationFeatureSpecification', name: 'Washer', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Kitchen', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Heating', value: true },
-    { '@type': 'LocationFeatureSpecification', name: 'Indoor fireplace', value: true },
   ],
   image: [
     '/assets/frontpage/facade_pool.webp',

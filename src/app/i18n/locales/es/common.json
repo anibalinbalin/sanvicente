@@ -151,7 +151,6 @@
       { "id": "high_chair", "name": "Banquetas" },
       { "id": "hot_water", "name": "Agua caliente" },
       { "id": "hot_water_kettle", "name": "Hervidor de agua" },
-      { "id": "indoor_fireplace", "name": "Chimenea interior" },
       { "id": "iron", "name": "Plancha" },
       { "id": "kitchen", "name": "Cocina" },
       { "id": "kitchenette", "name": "Barra" },
