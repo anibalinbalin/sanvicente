@@ -63,7 +63,7 @@ export default async function ProjectPage({ params }: Props) {
             <ThemeImage
               src={media.url}
               darkSrc={media.darkUrl}
-              alt={`${project.translationKey ? t(project.translationKey) : project.name} - ${t('images.count', { count: index + 1 })}`}
+              alt={media.alt?.[locale] ?? project.name}
               width={1920}
               height={1080}
               style={{ width: '100%', height: 'auto' }}
