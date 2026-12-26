@@ -101,7 +101,7 @@ const structuredData = {
   numberOfPartialBathrooms: 1,
   floorSize: {
     '@type': 'QuantitativeValue',
-    value: 150,
+    value: 200,
     unitCode: 'MTK',
   },
   amenityFeature: [
