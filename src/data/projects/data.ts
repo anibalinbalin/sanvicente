@@ -115,6 +115,13 @@ export const projects: Project[] = [
       },
       {
         id: '14',
+        url: '/assets/images/Exterior/ext_dusk_front_2026-12.webp',
+        alt: { en: 'Front of the house at dusk, with the living room lit', es: 'Frente de la casa al atardecer, con el living iluminado' },
+        width: 2560,
+        height: 1786
+      },
+      {
+        id: '15',
         url: '/assets/images_night/Exterior/night_exterior_IMG_8426.webp',
         alt: { en: 'Lit wooden arbour beside the house at night', es: 'Glorieta de madera iluminada junto a la casa, de noche' },
         width: 4032,
@@ -553,7 +560,7 @@ export const projects: Project[] = [
     },
     featureMediaWide: {
       id: 'wide',
-      url: '/assets/images/Additional_Photos/gym_IMG_7972.webp',
+      url: '/assets/images/Additional_Photos/gym_2026-12.webp',
       width: 2560,
       height: 1932
     },
@@ -574,7 +581,7 @@ export const projects: Project[] = [
       },
       {
         id: '3',
-        url: '/assets/images/Additional_Photos/gym_IMG_7972.webp',
+        url: '/assets/images/Additional_Photos/gym_2026-12.webp',
         alt: { en: 'Outdoor gym among the pine trees', es: 'Gimnasio al aire libre entre los pinos' },
         width: 2560,
         height: 1932
