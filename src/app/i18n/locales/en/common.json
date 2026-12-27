@@ -167,5 +167,28 @@
       { "id": "wifi", "name": "Wifi" },
       { "id": "wine_glasses", "name": "Wine glasses" }
     ]
+  },
+  "planos": {
+    "title": "Floor plans",
+    "alt": "Plan of the house from above: three bedrooms, kitchen, dining and living area in the middle, and the pergola with barbecue and the pool at the back",
+    "garden": "Garden",
+    "street": "Street",
+    "original": "The architect's original project",
+    "originalAlt": "Architect's sheet with floor plan, roof, facades and sections",
+    "places": {
+      "bedroom1": "Bedroom 1, king bed",
+      "bedroom2": "Bedroom 2, two single beds",
+      "bedroom3": "Bedroom 3, queen bed",
+      "ensuite": "En-suite bathroom",
+      "bath": "Bathroom",
+      "toilet": "Guest toilet",
+      "laundry": "Laundry",
+      "kitchen": "Kitchen",
+      "dining": "Dining area",
+      "living": "Living area",
+      "pergola": "Pergola",
+      "bbq": "Barbecue",
+      "pool": "Pool"
+    }
   }
 } 
