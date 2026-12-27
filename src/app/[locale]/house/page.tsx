@@ -81,6 +81,7 @@ export default async function HousePage({
           wifiTitle={t('technology.wifi.title')}
           wifiDescription={t('technology.wifi.description')}
           wifiNetworks={t('technology.wifi.networks')}
+          wifiPassword={t('technology.wifi.password')}
           audioTitle={t('technology.audio.title')}
           audioDescription={t('technology.audio.description')}
         />

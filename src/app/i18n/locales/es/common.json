@@ -4,7 +4,7 @@
     "introduction": {
       "title": "Pueblo San Vicente",
       "subtitle": "Maldonado, Uruguay.",
-      "description": "Casa de estilo nórdico ubicada en Pueblo San Vicente. Entre La Barra y José Ignacio, entre el campo y el océano. A 8 minutos de las playas de Manantiales y a 15 de José Ignacio.\n\nCuenta con 200 metros cuadrados, 3 dormitorios, 2 baños y un toilette. Cocina integrada al living. El dormitorio 1 tiene cama king y baño en suite, el 2 dos camas individuales y el 3 cama queen.\n\nEn el jardín trasero, junto a la pérgola, hay una piscina privada climatizada. Bajo la pérgola están el parrillero, una mesa y sillones. Al fondo, un jardín amplio donde los niños pueden jugar.\n\nFue diseñada para estar integrada a sus espacios verdes y maximizar el contacto con la naturaleza.\nEl frente y parte trasera se abren en su totalidad dejando un espacio libre entre ambos jardines.",
+      "description": "Casa de estilo nórdico en Pueblo San Vicente, entre La Barra y José Ignacio, entre el campo y el océano. A 8 minutos en auto de las playas de Manantiales y a 15 de José Ignacio.\n\nTiene 200 metros cuadrados, 3 dormitorios, 2 baños y un toilette, con cocina integrada al living. El dormitorio 1 tiene cama king y baño en suite, el 2 dos camas individuales y el 3 cama queen.\n\nEn el jardín de atrás, junto a la pérgola, hay una piscina privada climatizada. Bajo la pérgola están el parrillero, una mesa y sillones. Al fondo, un jardín amplio donde los niños pueden jugar.\n\nEl frente y la parte de atrás se abren por completo y unen los dos jardines.\n\nLa casa no tiene aire acondicionado. Tiene aislación térmica y acústica y, como está cerca del mar, la brisa la refresca durante el día. Los tres dormitorios tienen ventiladores de techo para la noche.",
       "descriptionTitle": "Descripción",
       "photoAlt": "Frente de Casa San Vicente",
       "mapCaption": "A 8 minutos en auto de Manantiales y a 15 de José Ignacio"
@@ -54,7 +54,7 @@
     "fauna": {
       "title": "Fauna",
       "description1": "Vivir en el campo significa compartir el espacio con la naturaleza.",
-      "description2": "Es frecuente que una gatita negra visite la casa como también algún que otro pájaro que aprovecha los ventanales abiertos para curiosear dentro de la misma."
+      "description2": "Es frecuente que una gatita negra visite la casa, y también algún que otro pájaro que entra a curiosear cuando los ventanales están abiertos."
     },
     "flora": {
       "title": "Flora",
@@ -66,26 +66,26 @@
         "title": "WiFi",
         "description": "Dos redes WiFi:",
         "networks": "2.4GHz y 5GHz",
-        "password": "Contraseña para ambas: antonpirulero"
+        "password": "La contraseña está en tu guía de llegada de Airbnb."
       },
       "audio": {
         "title": "Sistema de Audio",
-        "description": "La casa cuenta con sistema Sonos que funciona con AirPlay. Al conectarse al WiFi, pueden seleccionar \"Sala de estar\" para utilizarlos.\nEn el dormitorio principal hay otro parlante AirPlay llamado \"Libratone\"."
+        "description": "La casa tiene un sistema Sonos que funciona con AirPlay. Una vez conectado al WiFi, elegí \"Sala de estar\" para usarlo.\nEn el dormitorio principal hay otro parlante AirPlay llamado \"Libratone\"."
       }
     },
     "kitchen": {
       "title": "Cocina",
       "extractor": {
         "title": "Extractor",
-        "description": "Se activa automáticamente al tirar la bandeja hacia afuera y se apaga al empujarla hacia atrás."
+        "description": "Se enciende solo al sacar la bandeja hacia afuera y se apaga al empujarla hacia atrás."
       },
       "oven": {
         "title": "Horno",
-        "description": "La función que se usa el 99% de las veces es la marcada en la imagen debajo. Ventilador con temperatura."
+        "description": "La función que se usa el 99% de las veces es la marcada en la imagen de abajo: ventilador con temperatura."
       },
       "cooktop": {
-        "title": "Cooktop",
-        "description": "El encendido requiere tres pasos:",
+        "title": "Anafe",
+        "description": "Se enciende en tres pasos:",
         "steps": {
           "1": "• Encenderlo",
           "2": "• Seleccionar la hornalla",
@@ -96,11 +96,11 @@
     "laundry": {
       "title": "Lavadero",
       "washer": {
-        "title": "Lavadora",
-        "description": "La función más practica es la \"Rápido\" de 30 minutos con centrifugado a 1200 rpm."
+        "title": "Lavarropas",
+        "description": "La función más práctica es \"Rápido\", de 30 minutos, con centrifugado a 1200 rpm."
       },
       "dryer": {
-        "title": "Secadora",
+        "title": "Secarropas",
         "description": "La opción más conveniente es la primera en sentido horario: \"Extra seco, listo para guardar\"."
       }
     }
@@ -124,33 +124,33 @@
     "title": "Amenities",
     "list": [
       { "id": "pool", "name": "Piscina privada climatizada" },
-      { "id": "barbecue_utensils", "name": "Elementos de barbacoa" },
-      { "id": "bbq_grill", "name": "Parrilla" },
+      { "id": "barbecue_utensils", "name": "Utensilios para el parrillero" },
+      { "id": "bbq_grill", "name": "Parrillero" },
       { "id": "beach_access", "name": "Acceso a la playa" },
       { "id": "bed_linens", "name": "Ropa de cama" },
-      { "id": "bidet", "name": "Bidé" },
+      { "id": "bidet", "name": "Bidet" },
       { "id": "blender", "name": "Thermomix" },
       { "id": "books_and_reading_material", "name": "Libros y material de lectura" },
-      { "id": "clothing_storage", "name": "Almacenamiento de ropa" },
+      { "id": "clothing_storage", "name": "Placares" },
       { "id": "cooking_basics", "name": "Elementos básicos de cocina" },
       { "id": "crib", "name": "Secarropas" },
-      { "id": "dedicated_workspace", "name": "Espacio de trabajo dedicado" },
+      { "id": "dedicated_workspace", "name": "Espacio de trabajo" },
       { "id": "dining_table", "name": "Mesa de comedor" },
       { "id": "dishes_and_silverware", "name": "Platos y cubiertos" },
       { "id": "drying_rack_for_clothing", "name": "Tender" },
       { "id": "ethernet_connection", "name": "Conexión Ethernet" },
-      { "id": "exercise_equipment", "name": "Equipo de GYM" },
+      { "id": "exercise_equipment", "name": "Equipos de gimnasio" },
       { "id": "extra_pillows_and_blankets", "name": "Almohadas y frazadas extras" },
       { "id": "fire_pit", "name": "Fogón" },
-      { "id": "free_parking_on_premises", "name": "Estacionamiento gratuito en el lugar" },
-      { "id": "freezer", "name": "Congelador" },
+      { "id": "free_parking_on_premises", "name": "Estacionamiento gratuito" },
+      { "id": "freezer", "name": "Freezer" },
       { "id": "gym", "name": "Gimnasio" },
       { "id": "hair_dryer", "name": "Secador de pelo" },
       { "id": "hangers", "name": "Perchas" },
       { "id": "heating", "name": "Calefacción" },
       { "id": "high_chair", "name": "Banquetas" },
       { "id": "hot_water", "name": "Agua caliente" },
-      { "id": "hot_water_kettle", "name": "Hervidor de agua" },
+      { "id": "hot_water_kettle", "name": "Jarra eléctrica" },
       { "id": "iron", "name": "Plancha" },
       { "id": "kitchen", "name": "Cocina" },
       { "id": "kitchenette", "name": "Barra" },
@@ -163,7 +163,7 @@
       { "id": "refrigerator", "name": "Heladera" },
       { "id": "room_darkening_shades", "name": "Blackouts" },
       { "id": "tv", "name": "TV" },
-      { "id": "washer", "name": "Lavadora" },
+      { "id": "washer", "name": "Lavarropas" },
       { "id": "wifi", "name": "WiFi" },
       { "id": "wine_glasses", "name": "Copas de vino" }
     ]
