@@ -4,7 +4,7 @@
     "introduction": {
       "title": "Pueblo San Vicente",
       "subtitle": "Maldonado, Uruguay.",
-      "description": "Casa de estilo nórdico ubicada en Pueblo San Vicente. Entre La Barra y José Ignacio, entre el campo y el océano. A 8 minutos de las playas de Manantiales y a 15 de José Ignacio.\n\nCuenta con 200 metros cuadrados, 3 dormitorios, 2 baños y un toilette. Cocina integrada al living. El dormitorio 1 tiene cama king y baño en suite, el 2 dos camas individuales y el 3 cama queen.\n\nEn el jardín trasero, junto a la pérgola, hay una piscina privada climatizada. Bajo la pérgola están el parrillero, una mesa y sillones.\n\nFue diseñada para estar integrada a sus espacios verdes y maximizar el contacto con la naturaleza.\nEl frente y parte trasera se abren en su totalidad dejando un espacio libre entre ambos jardines.",
+      "description": "Casa de estilo nórdico ubicada en Pueblo San Vicente. Entre La Barra y José Ignacio, entre el campo y el océano. A 8 minutos de las playas de Manantiales y a 15 de José Ignacio.\n\nCuenta con 200 metros cuadrados, 3 dormitorios, 2 baños y un toilette. Cocina integrada al living. El dormitorio 1 tiene cama king y baño en suite, el 2 dos camas individuales y el 3 cama queen.\n\nEn el jardín trasero, junto a la pérgola, hay una piscina privada climatizada. Bajo la pérgola están el parrillero, una mesa y sillones. Al fondo, un jardín amplio donde los niños pueden jugar.\n\nFue diseñada para estar integrada a sus espacios verdes y maximizar el contacto con la naturaleza.\nEl frente y parte trasera se abren en su totalidad dejando un espacio libre entre ambos jardines.",
       "descriptionTitle": "Descripción",
       "photoAlt": "Frente de Casa San Vicente",
       "mapCaption": "A 8 minutos en auto de Manantiales y a 15 de José Ignacio"
@@ -159,7 +159,6 @@
       { "id": "outdoor_dining_area", "name": "Comedor al aire libre" },
       { "id": "outdoor_furniture", "name": "Muebles de exterior" },
       { "id": "outdoor_kitchen", "name": "Cocina al aire libre" },
-      { "id": "outdoor_playground", "name": "Parque infantil al aire libre" },
       { "id": "oven", "name": "Horno" },
       { "id": "refrigerator", "name": "Heladera" },
       { "id": "room_darkening_shades", "name": "Blackouts" },
