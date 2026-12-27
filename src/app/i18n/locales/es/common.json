@@ -167,5 +167,28 @@
       { "id": "wifi", "name": "WiFi" },
       { "id": "wine_glasses", "name": "Copas de vino" }
     ]
+  },
+  "planos": {
+    "title": "Planos",
+    "alt": "Plano de la casa visto desde arriba: tres dormitorios, cocina, comedor y living en el centro, y atrás la pérgola con parrillero y la piscina",
+    "garden": "Jardín",
+    "street": "Calle",
+    "original": "Proyecto original del arquitecto",
+    "originalAlt": "Lámina del arquitecto con planta, techo, fachadas y cortes",
+    "places": {
+      "bedroom1": "Dormitorio 1, cama king",
+      "bedroom2": "Dormitorio 2, dos camas individuales",
+      "bedroom3": "Dormitorio 3, cama queen",
+      "ensuite": "Baño en suite",
+      "bath": "Baño",
+      "toilet": "Toilette",
+      "laundry": "Lavadero",
+      "kitchen": "Cocina",
+      "dining": "Comedor",
+      "living": "Living",
+      "pergola": "Pérgola",
+      "bbq": "Parrillero",
+      "pool": "Piscina"
+    }
   }
 } 
