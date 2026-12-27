@@ -2,13 +2,13 @@
 
 import { css } from 'ds/css';
 import { stack } from 'ds/patterns';
-import { WifiPassword } from '../ui/wifi-password';
 
 interface TechnologySectionProps {
   title: string;
   wifiTitle: string;
   wifiDescription: string;
   wifiNetworks: string;
+  wifiPassword: string;
   audioTitle: string;
   audioDescription: string;
 }
@@ -18,6 +18,7 @@ export function TechnologySection({
   wifiTitle,
   wifiDescription,
   wifiNetworks,
+  wifiPassword,
   audioTitle,
   audioDescription,
 }: TechnologySectionProps) {
@@ -33,7 +34,7 @@ export function TechnologySection({
           </h3>
           <p className={css({ textStyle: 'body' })}>{wifiDescription}</p>
           <p className={css({ textStyle: 'body' })}>{wifiNetworks}</p>
-          <WifiPassword />
+          <p className={css({ textStyle: 'body' })}>{wifiPassword}</p>
         </div>
         <div className={stack({ gap: 's' })}>
           <h3 className={css({ textStyle: 'base', fontSize: '1', lineHeight: 'tight' })}>

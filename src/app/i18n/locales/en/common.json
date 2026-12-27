@@ -4,7 +4,7 @@
     "introduction": {
       "title": "Pueblo San Vicente",
       "subtitle": "Maldonado, Uruguay.",
-      "description": "The house is Nordic-style. It is located in Pueblo San Vicente, between La Barra and José Ignacio, between the countryside and the ocean. 8 minutes from the beaches of Manantiales and 15 from José Ignacio.\n\nIt has 200 square meters, 3 bedrooms, 2 bathrooms and a guest toilet. Kitchen integrated with the living room. Bedroom 1 has a king bed and an en-suite bathroom, bedroom 2 has two single beds and bedroom 3 has a queen bed.\n\nIn the back garden, beside the pergola, there is a private heated pool. Under the pergola there is a barbecue, a table and armchairs. Beyond it is a large garden where children can play.\n\nIt was designed to be integrated with its green spaces and maximize contact with nature.\nThe front and back open completely, leaving a free space between both gardens.",
+      "description": "A Nordic-style house in Pueblo San Vicente, between La Barra and José Ignacio, between the countryside and the ocean. It is an 8-minute drive from the beaches of Manantiales and 15 minutes from José Ignacio.\n\nIt has 200 square meters, 3 bedrooms, 2 bathrooms and a guest toilet, with an open-plan kitchen and living room. Bedroom 1 has a king bed and an en-suite bathroom, bedroom 2 has two single beds and bedroom 3 has a queen bed.\n\nIn the back garden, beside the pergola, there is a private heated pool. Under the pergola there is a barbecue, a table and armchairs. Beyond it is a large garden where children can play.\n\nThe front and back open completely and connect both gardens.\n\nThe house has no air conditioning. It is thermally and acoustically insulated, and the ocean nearby brings a breeze during the day. All three bedrooms have ceiling fans for the night.",
       "descriptionTitle": "Description",
       "photoAlt": "Street facade of Casa San Vicente",
       "mapCaption": "An 8-minute drive from Manantiales and 15 minutes from José Ignacio"
@@ -54,7 +54,7 @@
     "fauna": {
       "title": "Fauna",
       "description1": "Living in the countryside means sharing space with nature.",
-      "description2": "It is common for a black cat to visit the house as well as the occasional bird that takes advantage of the open windows to peek inside."
+      "description2": "A black cat often visits the house, along with the occasional bird that comes in to look around when the windows are open."
     },
     "flora": {
       "title": "Flora",
@@ -66,26 +66,26 @@
         "title": "WiFi",
         "description": "Two WiFi networks:",
         "networks": "2.4GHz and 5GHz",
-        "password": "Password for both: antonpirulero"
+        "password": "The password is in your Airbnb arrival guide."
       },
       "audio": {
         "title": "Audio System",
-        "description": "The house has a Sonos system that works with AirPlay. When connected to WiFi, you can select \"Living Room\" to use them.\nIn the main bedroom there is another AirPlay speaker called \"Libratone.\""
+        "description": "The house has a Sonos system that works with AirPlay. Once you are on the WiFi, select \"Living Room\" to use it.\nIn the main bedroom there is another AirPlay speaker called \"Libratone.\""
       }
     },
     "kitchen": {
       "title": "Kitchen",
       "extractor": {
         "title": "Extractor Fan",
-        "description": "It activates automatically when pulling the tray outward and turns off when pushing it back."
+        "description": "It turns on when you pull the tray out and turns off when you push it back in."
       },
       "oven": {
         "title": "Oven",
-        "description": "The function used 99% of the time is the one marked in the image below. Fan with temperature."
+        "description": "The function used 99% of the time is the one marked in the image below: fan with heat."
       },
       "cooktop": {
         "title": "Cooktop",
-        "description": "Starting requires three steps:",
+        "description": "Turning it on takes three steps:",
         "steps": {
           "1": "• Turn it on",
           "2": "• Select the burner",
@@ -97,7 +97,7 @@
       "title": "Laundry",
       "washer": {
         "title": "Washing Machine",
-        "description": "The most practical function is the \"Quick\" 30-minute with spinning at 1200 rpm."
+        "description": "The most practical cycle is the 30-minute \"Quick\" wash, with a 1200 rpm spin."
       },
       "dryer": {
         "title": "Dryer",

@@ -46,7 +46,7 @@ Por la noche, suelen aparecer insectos atraídos por la luz. Todos son inofensiv
 Prácticamente todas las plantas son autosuficientes, y un jardinero atiende el parque una vez por semana. Las únicas flores que requieren un poco de agua extra son las flores moradas, así que si desea regarlas cuando las vea marchitas, siéntase libre de hacerlo.
 
 ## Tecnología
-WiFi. La señal es anónima con dos opciones, 2.4ghz y 5ghz. Ambas con la misma contraseña: antonpirulero. Como regla general, la señal de 5ghz es más rápida y eso es suficiente.
+WiFi. La señal es anónima con dos opciones, 2.4ghz y 5ghz. Ambas con la misma contraseña: (en la guía de llegada de Airbnb). Como regla general, la señal de 5ghz es más rápida y eso es suficiente.
 
 La casa tiene un sistema de audio Sonos vía AirPlay. Una vez conectado al WiFi, tiene la opción de elegir Living Room (si usa Spotify, por ejemplo). En el dormitorio, hay otro altavoz AirPlay llamado Libratone.
 
